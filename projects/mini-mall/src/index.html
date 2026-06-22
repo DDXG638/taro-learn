@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>多端商城</title>
+  <script>
+    // H5 端适配：动态设置根字体大小（rem 方案，配合 postcss-pxtorem）
+    !function() {
+      var doc = document.documentElement
+      function setRem() {
+        var width = doc.clientWidth
+        var rem = width / 375 * 20
+        doc.style.fontSize = rem + 'px'
+      }
+      setRem()
+      window.addEventListener('resize', setRem)
+    }()
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+</body>
+</html>
